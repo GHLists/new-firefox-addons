@@ -9,15 +9,16 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 15:19 UTC
+## Latest list — 2026-11-30 19:20 UTC
 
-New add-ons created between 2026-11-30 14:20 UTC and 2026-11-30 15:19 UTC.
+New add-ons created between 2026-11-30 18:21 UTC and 2026-11-30 19:20 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-11-30T15-19-51-64876Z.csv)
+[Full CSV](data/new-firefox-addons-2026-11-30T19-20-15-463957Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-11-30 14:27:42 | [#0000ff Blue](https://addons.mozilla.org/firefox/addon/0000ff-blue) | 1.0 | 0 | maybell | Blue theme for firefox browser |
+| 2026-11-30 18:46:11 | [Polar Aurora](https://addons.mozilla.org/firefox/addon/polar-aurora) | 1.0 | 0 | Aegis | A simple dark aesthetic with teal/seafoam highlights. |
+| 2026-11-30 18:48:06 | [bodacious44.net theme](https://addons.mozilla.org/firefox/addon/bodacious44-net-theme) | 1.0 | 0 | TrashMarine | Theme based on bodacious44.net |
 
 ## Data source
 
