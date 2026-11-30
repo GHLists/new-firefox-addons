@@ -9,15 +9,15 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 03:21 UTC
+## Latest list — 2026-11-30 15:19 UTC
 
-New add-ons created between 2026-11-29 02:20 UTC and 2026-11-29 03:21 UTC.
+New add-ons created between 2026-11-30 14:20 UTC and 2026-11-30 15:19 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-11-29T03-21-16-634385Z.csv)
+[Full CSV](data/new-firefox-addons-2026-11-30T15-19-51-64876Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-11-29 02:31:37 | [Wine Satin](https://addons.mozilla.org/firefox/addon/wine-satin) | 1.0.1 | 0 | Nullplush | A dark burgundy satin theme with translucent toolbars and pearl lettering. |
+| 2026-11-30 14:27:42 | [#0000ff Blue](https://addons.mozilla.org/firefox/addon/0000ff-blue) | 1.0 | 0 | maybell | Blue theme for firefox browser |
 
 ## Data source
 
