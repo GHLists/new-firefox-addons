@@ -9,16 +9,17 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 19:20 UTC
+## Latest list — 2026-12-01 04:21 UTC
 
-New add-ons created between 2026-11-30 18:21 UTC and 2026-11-30 19:20 UTC.
+New add-ons created between 2026-12-01 03:21 UTC and 2026-12-01 04:21 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-11-30T19-20-15-463957Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-01T04-21-45-649666Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-11-30 18:46:11 | [Polar Aurora](https://addons.mozilla.org/firefox/addon/polar-aurora) | 1.0 | 0 | Aegis | A simple dark aesthetic with teal/seafoam highlights. |
-| 2026-11-30 18:48:06 | [bodacious44.net theme](https://addons.mozilla.org/firefox/addon/bodacious44-net-theme) | 1.0 | 0 | TrashMarine | Theme based on bodacious44.net |
+| 2026-12-01 03:30:20 | [Alpenglow Seagreen](https://addons.mozilla.org/firefox/addon/alpenglow-seagreen) | 4.2 | 0 | moonwalk | A dark gradient Firefox theme with a navy gradient to muted sea-green fade. |
+| 2026-12-01 03:38:26 | [mekeshpeke](https://addons.mozilla.org/firefox/addon/mekeshpeke) | 1.0 | 0 | Сима | фон красивенький |
+| 2026-12-01 04:01:35 | [defo!!](https://addons.mozilla.org/firefox/addon/defo) | 1.0 | 0 | Lulu | a |
 
 ## Data source
 
