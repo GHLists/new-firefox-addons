@@ -9,15 +9,15 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 23:20 UTC
+## Latest list — 2026-12-07 22:18 UTC
 
-New add-ons created between 2026-12-04 22:20 UTC and 2026-12-04 23:20 UTC.
+New add-ons created between 2026-12-07 21:20 UTC and 2026-12-07 22:18 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-04T23-20-18-003945Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-07T22-18-55-392991Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-04 22:26:38 | [Obsidian Mint](https://addons.mozilla.org/firefox/addon/obsidian-mint) | 1.0 | 0 | Kostya | Clean deep black dark theme with subtle grid texture and vibrant emerald mint a… |
+| 2026-12-07 21:32:05 | [Soft Midnight](https://addons.mozilla.org/firefox/addon/soft-midnight) | 1.0 | 0 | Andrija Cenic | Soft Midnight - basic abstract solid color theme. |
 
 ## Data source
 
