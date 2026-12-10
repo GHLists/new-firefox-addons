@@ -9,15 +9,16 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 02:19 UTC
+## Latest list — 2026-12-10 17:20 UTC
 
-New add-ons created between 2026-12-10 01:20 UTC and 2026-12-10 02:19 UTC.
+New add-ons created between 2026-12-10 16:20 UTC and 2026-12-10 17:20 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-10T02-19-17-514128Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-10T17-20-31-264348Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-10 01:33:07 | [Soft OLED Black](https://addons.mozilla.org/firefox/addon/soft-oled-black) | 1.0 | 0 | Xenopristinus | Pure Black for OLED efficiency mixed with white text and some soft purple accen… |
+| 2026-12-10 16:48:30 | [winter books by M♥Donna](https://addons.mozilla.org/firefox/addon/winter-books-by-m-donna) | 1.0 | 0 | MaDonna | Winter is the best time to read a good book. I read every night. Good for the s… |
+| 2026-12-10 17:03:19 | [RFP Tab Dark — Tab Strip Only](https://addons.mozilla.org/firefox/addon/rfp-tab-dark-tab-strip-only) | 1.0.0 | 0 | parrosive | A minimal dark Firefox browser theme for the tab strip. It does not modify webs… |
 
 ## Data source
 
