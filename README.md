@@ -9,15 +9,15 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 00:22 UTC
+## Latest list — 2026-12-14 00:20 UTC
 
-New add-ons created between 2026-12-12 23:20 UTC and 2026-12-13 00:22 UTC.
+New add-ons created between 2026-12-13 23:22 UTC and 2026-12-14 00:20 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-13T00-22-11-905105Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-14T00-20-05-929432Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-12 23:37:39 | [fur cat](https://addons.mozilla.org/firefox/addon/fur-cat) | 2.0 | 0 | dicvol | Just changes the topic xD |
+| 2026-12-13 23:34:52 | [ojos alicization](https://addons.mozilla.org/firefox/addon/ojos-alicization) | 1.0 | 0 | Its Yaqi | alicization sao |
 
 ## Data source
 
