@@ -9,15 +9,15 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 16:18 UTC
+## Latest list — 2026-12-18 03:21 UTC
 
-New add-ons created between 2026-12-15 15:21 UTC and 2026-12-15 16:18 UTC.
+New add-ons created between 2026-12-18 02:19 UTC and 2026-12-18 03:21 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-15T16-18-54-473376Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-18T03-21-58-64698Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-15 15:49:46 | [chaos arc](https://addons.mozilla.org/firefox/addon/chaos-arc) | 1.0 | 0 | DogeDaVala | neco arc chaos theme to make your firefox looks nice |
+| 2026-12-18 02:28:53 | [Stardew Summer Theme 2](https://addons.mozilla.org/firefox/addon/stardew-summer-theme-2) | 1.0 | 0 | LeafTH | Thay đổi màu chữ theme đã có sẵn Cre: Stardew Valley Summer Theme by Lizzie |
 
 ## Data source
 
