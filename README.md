@@ -9,15 +9,15 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 19:20 UTC
+## Latest list — 2026-12-20 16:19 UTC
 
-New add-ons created between 2026-12-19 18:21 UTC and 2026-12-19 19:20 UTC.
+New add-ons created between 2026-12-20 15:19 UTC and 2026-12-20 16:19 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-19T19-20-24-74775Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-20T16-19-23-533161Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-19 18:34:47 | [Midnight Glass PinkPanther](https://addons.mozilla.org/firefox/addon/midnight-glass-pinkpanther) | 1.0 | 0 | Mone43Maus | Ein weiteres Theme, aus meiner Midnight-Glass-Reihe ! Wieder auf dem mitternach… |
+| 2026-12-20 15:49:55 | [Tidelight Still](https://addons.mozilla.org/firefox/addon/tidelight-still) | 1.0 | 0 | Maaren | Tidelight without the motion: soft blue and peach blobs at rest, turning to sun… |
 
 ## Data source
 
