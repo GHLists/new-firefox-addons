@@ -9,15 +9,15 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 16:19 UTC
+## Latest list — 2026-12-20 21:19 UTC
 
-New add-ons created between 2026-12-20 15:19 UTC and 2026-12-20 16:19 UTC.
+New add-ons created between 2026-12-20 20:22 UTC and 2026-12-20 21:19 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-20T16-19-23-533161Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-20T21-19-21-045538Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-20 15:49:55 | [Tidelight Still](https://addons.mozilla.org/firefox/addon/tidelight-still) | 1.0 | 0 | Maaren | Tidelight without the motion: soft blue and peach blobs at rest, turning to sun… |
+| 2026-12-20 20:52:57 | [animated eye thene](https://addons.mozilla.org/firefox/addon/animated-eye-thene) | 1.0 | 0 | Marcy | Animated eye theme |
 
 ## Data source
 
