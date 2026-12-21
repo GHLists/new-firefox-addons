@@ -9,15 +9,15 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 21:19 UTC
+## Latest list — 2026-12-21 17:19 UTC
 
-New add-ons created between 2026-12-20 20:22 UTC and 2026-12-20 21:19 UTC.
+New add-ons created between 2026-12-21 16:19 UTC and 2026-12-21 17:19 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-20T21-19-21-045538Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-21T17-19-31-283313Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-20 20:52:57 | [animated eye thene](https://addons.mozilla.org/firefox/addon/animated-eye-thene) | 1.0 | 0 | Marcy | Animated eye theme |
+| 2026-12-21 16:19:26 | [Gilt Monolith](https://addons.mozilla.org/firefox/addon/gilt-monolith) | 1.0.0 | 0 | waterbear | Art Deco meets Neo-Brutalism: oxblood lacquer, hard gilt rules and a rising sun… |
 
 ## Data source
 
