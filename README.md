@@ -9,16 +9,15 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 21:22 UTC
+## Latest list — 2026-12-24 06:21 UTC
 
-New add-ons created between 2026-12-22 20:18 UTC and 2026-12-22 21:22 UTC.
+New add-ons created between 2026-12-24 05:21 UTC and 2026-12-24 06:21 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-22T21-22-25-768001Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-24T06-21-41-019353Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-22 20:41:04 | [Throwback RYB 85 — Flat Contrast](https://addons.mozilla.org/firefox/addon/throwback-ryb-85-flat-contrast) | 1.0.4 | 0 | BigDwick | 1985 3-Floppy RYB flat-contrast theme matching the Throwback RYB 85 Windows 11… |
-| 2026-12-22 20:51:33 | [New Year’s snowfall](https://addons.mozilla.org/firefox/addon/new-year-s-snowfall) | 1.0 | 0 | sanek | A festive midnight-blue Firefox theme with gently falling snow, a snowman, a bl… |
+| 2026-12-24 05:32:14 | [No Gods, No Masters - Punk Theme](https://addons.mozilla.org/firefox/addon/no-gods-no-masters-punk-theme) | 1.0 | 0 | Makala | Grayscale with red accent, punk theme for Firefox. |
 
 ## Data source
 
