@@ -9,18 +9,17 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 17:19 UTC
+## Latest list — 2026-12-24 18:23 UTC
 
-New add-ons created between 2026-12-24 16:21 UTC and 2026-12-24 17:19 UTC.
+New add-ons created between 2026-12-24 17:19 UTC and 2026-12-24 18:23 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-24T17-19-26-534872Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-24T18-23-02-727924Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-24 16:28:33 | [Black Jaguar Print · Hoome](https://addons.mozilla.org/firefox/addon/black-jaguar-print-hoome) | 1.3.0 | 0 | pedro dev | Black Jaguar Print: the big dotted rosettes of a jaguar, to dress up your brows… |
-| 2026-12-24 16:28:53 | [Sky Blue Dog Paw Prints · Hoome](https://addons.mozilla.org/firefox/addon/sky-blue-dog-paws-hoome) | 1.3.0 | 0 | pedro dev | Sky Blue Dog Paw Prints: prints scattered at random, never touching, across you… |
-| 2026-12-24 16:29:12 | [Black 3D Relief · Hoome](https://addons.mozilla.org/firefox/addon/black-3d-relief-hoome) | 1.3.0 | 0 | pedro dev | Black 3D Relief: raised contour lines in a single tone, with soft shadows, acro… |
-| 2026-12-24 16:42:23 | [photon light theme accurate](https://addons.mozilla.org/firefox/addon/photon-light-theme-accurate) | 1.0 | 0 | A office chair | trying to get the theme right i don't know if it looks good or not |
+| 2026-12-24 17:32:47 | [Ballerina Snow Globes](https://addons.mozilla.org/firefox/addon/ballerina-snow-globes) | 1.0 | 0 | Fyreheart | Christmassy dolls dance under glass decorated with ribbons and golden stars. im… |
+| 2026-12-24 17:39:39 | [Pup and Kit at Window by M♥Donna](https://addons.mozilla.org/firefox/addon/pup-and-kit-adow-by-m-donna) | 1.0 | 0 | MaDonna | Puppy and a Kitten looking out the window waiting.... |
+| 2026-12-24 17:51:32 | [Candy House Snow Globes](https://addons.mozilla.org/firefox/addon/candy-house-snow-globes) | 1.0 | 0 | Fyreheart | A festive pattern of sweet cookies homes and bear soldiers! image from Spoonflo… |
 
 ## Data source
 
