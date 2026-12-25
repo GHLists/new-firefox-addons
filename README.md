@@ -9,17 +9,16 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 18:23 UTC
+## Latest list — 2026-12-25 16:19 UTC
 
-New add-ons created between 2026-12-24 17:19 UTC and 2026-12-24 18:23 UTC.
+New add-ons created between 2026-12-25 15:20 UTC and 2026-12-25 16:19 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-24T18-23-02-727924Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-25T16-19-53-499857Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-24 17:32:47 | [Ballerina Snow Globes](https://addons.mozilla.org/firefox/addon/ballerina-snow-globes) | 1.0 | 0 | Fyreheart | Christmassy dolls dance under glass decorated with ribbons and golden stars. im… |
-| 2026-12-24 17:39:39 | [Pup and Kit at Window by M♥Donna](https://addons.mozilla.org/firefox/addon/pup-and-kit-adow-by-m-donna) | 1.0 | 0 | MaDonna | Puppy and a Kitten looking out the window waiting.... |
-| 2026-12-24 17:51:32 | [Candy House Snow Globes](https://addons.mozilla.org/firefox/addon/candy-house-snow-globes) | 1.0 | 0 | Fyreheart | A festive pattern of sweet cookies homes and bear soldiers! image from Spoonflo… |
+| 2026-12-25 15:26:25 | [Beach Cabins](https://addons.mozilla.org/firefox/addon/beach-cabins) | 2.0 | 0 | Rofikul islam | Striped wooden cabins in a row on a sunny beach. |
+| 2026-12-25 16:00:46 | [Lemon Branch](https://addons.mozilla.org/firefox/addon/lemon-branch) | 2.0 | 0 | minhaz | Ripe lemons and white blossoms on a leafy tree. |
 
 ## Data source
 
