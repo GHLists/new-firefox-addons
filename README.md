@@ -9,16 +9,15 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 19:19 UTC
+## Latest list — 2026-12-26 05:19 UTC
 
-New add-ons created between 2026-12-25 18:22 UTC and 2026-12-25 19:19 UTC.
+New add-ons created between 2026-12-26 04:20 UTC and 2026-12-26 05:19 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-25T19-19-48-904516Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-26T05-19-55-319922Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-25 18:24:35 | [White 3D Relief · Hoome](https://addons.mozilla.org/firefox/addon/white-3d-relief-hoome) | 1.3.0 | 0 | pedro dev | White 3D Relief: raised contour lines in a single tone, with soft shadows, acro… |
-| 2026-12-25 18:25:36 | [Purple Layered Relief · Hoome](https://addons.mozilla.org/firefox/addon/purple-layered-relief-hoome) | 1.3.0 | 0 | pedro dev | Purple Layered Relief: wide layers stacked one over another, with soft shadows… |
+| 2026-12-26 04:56:14 | [VR Anime: Moonlit Horizon (anime)](https://addons.mozilla.org/firefox/addon/vr-anime-moonlit-horizon-anime) | 1.0.2 | 0 | Paradox King | A moonlit VR-anime browser theme with a futuristic character, cherry blossoms,… |
 
 ## Data source
 
