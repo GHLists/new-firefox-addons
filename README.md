@@ -9,15 +9,15 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 05:19 UTC
+## Latest list — 2026-12-26 16:18 UTC
 
-New add-ons created between 2026-12-26 04:20 UTC and 2026-12-26 05:19 UTC.
+New add-ons created between 2026-12-26 15:18 UTC and 2026-12-26 16:18 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-26T05-19-55-319922Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-26T16-18-55-325165Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-26 04:56:14 | [VR Anime: Moonlit Horizon (anime)](https://addons.mozilla.org/firefox/addon/vr-anime-moonlit-horizon-anime) | 1.0.2 | 0 | Paradox King | A moonlit VR-anime browser theme with a futuristic character, cherry blossoms,… |
+| 2026-12-26 16:05:32 | [dark gray and blue](https://addons.mozilla.org/firefox/addon/dark-gray-and-blue) | 1.0 | 0 | avery | a dark gray theme with blue accents |
 
 ## Data source
 
