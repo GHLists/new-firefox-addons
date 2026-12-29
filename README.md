@@ -9,15 +9,15 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 16:18 UTC
+## Latest list — 2026-12-29 13:18 UTC
 
-New add-ons created between 2026-12-26 15:18 UTC and 2026-12-26 16:18 UTC.
+New add-ons created between 2026-12-29 12:21 UTC and 2026-12-29 13:18 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-26T16-18-55-325165Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-29T13-18-57-576569Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-26 16:05:32 | [dark gray and blue](https://addons.mozilla.org/firefox/addon/dark-gray-and-blue) | 1.0 | 0 | avery | a dark gray theme with blue accents |
+| 2026-12-29 12:48:33 | [VBC2 Escuro](https://addons.mozilla.org/firefox/addon/vbc2-escuro) | 1.0 | 0 | Marcos | Tema sutil e elegante inspirado no VBC2 (SSD Brazil): azul-marinho, azul e um t… |
 
 ## Data source
 
