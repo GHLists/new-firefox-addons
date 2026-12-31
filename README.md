@@ -9,15 +9,15 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 13:18 UTC
+## Latest list — 2026-12-31 22:20 UTC
 
-New add-ons created between 2026-12-29 12:21 UTC and 2026-12-29 13:18 UTC.
+New add-ons created between 2026-12-31 21:22 UTC and 2026-12-31 22:20 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-29T13-18-57-576569Z.csv)
+[Full CSV](data/new-firefox-addons-2026-12-31T22-20-31-732742Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-29 12:48:33 | [VBC2 Escuro](https://addons.mozilla.org/firefox/addon/vbc2-escuro) | 1.0 | 0 | Marcos | Tema sutil e elegante inspirado no VBC2 (SSD Brazil): azul-marinho, azul e um t… |
+| 2026-12-31 22:01:14 | [OLED Black · Amber](https://addons.mozilla.org/firefox/addon/oled-black-amber) | 1.0.0 | 0 | PatientSheep | Pure black theme for OLED monitors. |
 
 ## Data source
 
