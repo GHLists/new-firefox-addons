@@ -9,15 +9,15 @@ e.g. [`data/new-firefox-addons-<timestamp>.csv`](data/).
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 22:20 UTC
+## Latest list — 2027-01-01 15:20 UTC
 
-New add-ons created between 2026-12-31 21:22 UTC and 2026-12-31 22:20 UTC.
+New add-ons created between 2027-01-01 14:18 UTC and 2027-01-01 15:20 UTC.
 
-[Full CSV](data/new-firefox-addons-2026-12-31T22-20-31-732742Z.csv)
+[Full CSV](data/new-firefox-addons-2027-01-01T15-20-25-561207Z.csv)
 
 | Created (UTC) | Add-on | Version | Users | Authors | Description |
 | :------------ | :----- | :------ | ----: | :------ | :---------- |
-| 2026-12-31 22:01:14 | [OLED Black · Amber](https://addons.mozilla.org/firefox/addon/oled-black-amber) | 1.0.0 | 0 | PatientSheep | Pure black theme for OLED monitors. |
+| 2027-01-01 14:22:49 | [Linux Mint Dark Bright](https://addons.mozilla.org/firefox/addon/linux-mint-dark-bright) | 1.0 | 0 | axle237 | Created specially for Linux Mint Mint-Y Dark theme/ |
 
 ## Data source
 
